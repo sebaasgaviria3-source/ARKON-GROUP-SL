@@ -1,0 +1,24 @@
+# ARKON group SL — Configuración para hosting Apache (Hostinger y similares)
+
+# Compresión
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml text/plain
+</IfModule>
+
+# Caché del navegador: imágenes y fuentes 1 año, CSS/JS 1 mes, HTML siempre fresco
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+AddType font/woff2 .woff2
+AddType image/webp .webp
+
+# El material original del cliente no se publica
+RedirectMatch 404 ^/_material-cliente/

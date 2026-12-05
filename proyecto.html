@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <title>Proyecto · ARKON group SL</title>
+  <meta name="description" content="Ficha de proyecto de ARKON group SL: descripción, trabajos realizados y galería de fotos.">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="marca" href="index.html#inicio" aria-label="ARKON group SL, ir al inicio">
+        <img src="assets/img/logo-arkon.webp" alt="" width="116" height="160">
+        <span class="marca__texto" aria-hidden="true">
+          <span class="marca__nombre">ARKON</span>
+          <span class="marca__sub">GROUP SL</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__lista" role="list">
+          <li><a class="nav__enlace" href="index.html#servicios">Servicios</a></li>
+          <li><a class="nav__enlace" href="index.html#proyectos">Proyectos</a></li>
+          <li><a class="nav__enlace" href="index.html#proceso">Cómo trabajamos</a></li>
+          <li><a class="nav__enlace" href="index.html#nosotros">Nosotros</a></li>
+          <li><a class="nav__enlace" href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a class="boton boton--oro cabecera__cta" href="index.html#contacto">Solicitar presupuesto</a>
+
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+        <span class="menu-boton__lineas"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú a pantalla completa en móvil -->
+  <div class="menu-movil" id="menu-movil">
+    <ul class="menu-movil__lista" role="list">
+      <li><a href="index.html#servicios">Servicios</a></li>
+      <li><a href="index.html#proyectos">Proyectos</a></li>
+      <li><a href="index.html#proceso">Cómo trabajamos</a></li>
+      <li><a href="index.html#nosotros">Nosotros</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+    <div class="menu-movil__pie">
+      <a class="boton boton--oro boton--bloque" href="index.html#contacto">Solicitar presupuesto</a>
+      <a class="boton boton--linea boton--bloque" href="tel:+34698687879">Llamar al 698 687 879</a>
+      <p>Madrid, Vigo y alrededores</p>
+    </div>
+  </div>
+
+  <main id="contenido">
+    <!-- Ficha generada desde assets/js/proyectos.js según ?id= -->
+    <section class="ficha-hero" id="ficha-hero" aria-labelledby="ficha-titulo">
+      <div class="contenedor ficha-hero__contenido">
+        <ol class="migas" role="list" aria-label="Ruta de navegación">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#proyectos">Proyectos</a></li>
+          <li aria-current="page" id="ficha-migas-actual">Proyecto</li>
+        </ol>
+        <p class="etiqueta" style="margin-top:24px" id="ficha-categoria">Proyecto</p>
+        <h1 class="ficha-hero__titulo" id="ficha-titulo">Cargando proyecto…</h1>
+        <p class="ficha-hero__resumen" id="ficha-resumen"></p>
+      </div>
+    </section>
+
+    <div class="contenedor" id="ficha-proyecto" style="padding-bottom:var(--seccion)">
+      <div id="ficha-cuerpo">
+        <div class="galeria">
+          <div class="galeria__principal" id="galeria-principal" tabindex="0" role="region" aria-label="Galería de fotos del proyecto. Usa las flechas del teclado para cambiar de foto.">
+            <button class="control control--prev" type="button" data-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+            <button class="control control--next" type="button" data-next aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+            <span class="galeria__contador" id="galeria-contador" aria-live="polite"></span>
+          </div>
+          <div class="galeria__miniaturas" id="galeria-miniaturas"></div>
+        </div>
+
+        <div class="ficha">
+          <div>
+            <h2 class="ficha__subtitulo">Descripción</h2>
+            <div class="ficha__texto" id="ficha-descripcion"></div>
+            <h2 class="ficha__subtitulo">Trabajos realizados</h2>
+            <ul class="ficha__trabajos" id="ficha-trabajos" role="list"></ul>
+          </div>
+          <aside class="tarjeta ficha__lateral" aria-labelledby="ficha-rapida">
+            <h2 class="ficha__subtitulo" id="ficha-rapida">Ficha rápida</h2>
+            <dl class="ficha__datos">
+              <div><dt>Categoría</dt><dd id="ficha-dato-categoria"></dd></div>
+              <div><dt>Tipo de trabajo</dt><dd id="ficha-dato-tipo"></dd></div>
+              <div><dt>Galería</dt><dd id="ficha-dato-fotos"></dd></div>
+            </dl>
+            <a class="boton boton--oro boton--bloque" id="ficha-consultar" href="index.html#contacto">Pedir presupuesto similar</a>
+            <a class="boton boton--linea boton--bloque" style="margin-top:12px" href="tel:+34698687879">Llamar al 698 687 879</a>
+          </aside>
+        </div>
+
+        <nav class="navegacion-proyectos" id="ficha-navegacion" aria-label="Otros proyectos"></nav>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= PIE ================= -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div class="pie__marca">
+          <a class="marca" href="index.html#inicio" aria-label="ARKON group SL, volver al inicio">
+            <img src="assets/img/logo-arkon.webp" alt="" width="116" height="160" loading="lazy">
+            <span class="marca__texto" aria-hidden="true"><span class="marca__nombre">ARKON</span><span class="marca__sub">GROUP SL</span></span>
+          </a>
+          <p class="pie__frase">Donde las ideas toman forma.</p>
+          <p>Construcción, reformas y rehabilitación en Madrid, Vigo y alrededores.</p>
+        </div>
+        <nav aria-label="Secciones">
+          <h2 class="pie__titulo">Secciones</h2>
+          <ul class="pie__lista" role="list">
+            <li><a href="index.html#servicios">Servicios</a></li>
+            <li><a href="index.html#proyectos">Proyectos</a></li>
+            <li><a href="index.html#proceso">Cómo trabajamos</a></li>
+            <li><a href="index.html#nosotros">Nosotros</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="pie__titulo">Contacto</h2>
+          <ul class="pie__lista" role="list">
+            <li><a href="tel:+34698687879">698 687 879</a></li>
+            <li><a href="mailto:Loropassos82@gmail.com">Loropassos82@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/lsreformasgeneral/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+        <nav aria-label="Información legal">
+          <h2 class="pie__titulo">Legal</h2>
+          <ul class="pie__lista" role="list">
+            <li><a href="aviso-legal.html">Aviso legal</a></li>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="pie__legal">
+        <!-- TODO: completar el CIF real -->
+        <p>© <span data-anio>2026</span> ARKON group SL · CIF: <span class="marcador">[pendiente]</span></p>
+        <p>Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="flotante" href="https://wa.me/34698687879" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a ARKON">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1.1L4 20z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1a4 4 0 01-2-2l1-1-1-2L9 9.5z"/></svg>
+  </a>
+
+  <a class="flotante" href="https://wa.me/34698687879" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a ARKON">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1.1L4 20z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1a4 4 0 01-2-2l1-1-1-2L9 9.5z"/></svg>
+  </a>
+  <script src="assets/js/proyectos.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

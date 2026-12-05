@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_material-cliente/
+
+# TODO: sustituir TU-DOMINIO por el dominio real
+Sitemap: https://www.TU-DOMINIO.es/sitemap.xml
